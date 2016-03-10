@@ -1,13 +1,17 @@
 #知识体系
 
-#Java
-## JAVA基础知识
-## 多线程
-## 性能调优
-## 前端：AngularJS，html5-
-##Spring
+##Java
+### JAVA基础知识
+### 多线程
+### 性能调优
+### 前端：AngularJS，html5-
+###Spring
 
-#计算机网络
+##Linux
+scp,rm, copy, chmod,ssh
+###linux内核
+###系统调用：调用系统定义的AP
+##计算机网络
 
 
 #系统设计
