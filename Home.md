@@ -3,6 +3,16 @@
 ##Java
 ### JAVA基础知识
 ### 多线程
+####ThreadLocal
+1. 作用：隔离线程之间的共享变量，每个线程拥有独立的副本
+2. 实现原理, 用Map管理线程，及其对应分配的副本
+####并发容器
+#####ConcurrentHashMap
+1. HashMap, HashTable的不足
+2. get原理？
+3. put原理？
+4. volitate？
+5. 高性能原因，如何分段？
 ### 性能调优
 ### 前端：AngularJS，html5-
 ###Spring
